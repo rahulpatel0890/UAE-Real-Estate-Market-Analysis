@@ -1,0 +1,4 @@
++ Purpose: Stores Power BI files used for interactive dashboards and reporting.
++ uae_real_estate_analysis.pbix
+  -  Interactive dashboard analyzing UAE real estate market trends
+  - Includes KPIs, filters, and visual insights for decision-making

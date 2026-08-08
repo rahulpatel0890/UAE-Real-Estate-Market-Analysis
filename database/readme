@@ -1,0 +1,6 @@
+Purpose: Stores the structured database used for querying and analysis.
+uae_real_estate.db – SQLite database created from the processed dataset.
+Used for:
+  - SQL-based analysis
+  - Power BI data connection
+  - Faster querying compared to CSV files

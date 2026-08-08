@@ -1,0 +1,13 @@
+Purpose: Contains all Jupyter notebooks used for data preparation and analysis.
+Notebooks:
+1_Data_Cleaning.ipynb
+Data loading
+Missing value treatment
+Data type corrections
+Data validation and cleaning steps
+
+2_EDA.ipynb
+Exploratory Data Analysis
+Trend analysis
+Price distribution and market insights
+Visualizations and key findings
